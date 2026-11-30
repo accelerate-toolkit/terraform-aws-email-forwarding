@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
-APM_VERSION := 0.38.0
-RENOVATE_VERSION := 44.257.9
+APM_VERSION := 0.39.1
+RENOVATE_VERSION := 45.4.0
 APM = UV_TOOL_DIR=$(CURDIR)/build/uv-tools uv tool run --from apm-cli==$(APM_VERSION) apm
 
 .PHONY: help check test fmt validate terraform-test
